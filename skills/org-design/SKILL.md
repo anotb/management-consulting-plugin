@@ -4,7 +4,7 @@ description: "Design organizational structures, operating models, role architect
 license: MIT
 metadata:
   category: engagement-delivery
-  version: "2.4.1"
+  version: "2.4.2"
   author: Anot
 ---
 

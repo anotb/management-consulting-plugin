@@ -1,12 +1,10 @@
 {
   "name": "management-consulting",
-  "displayName": "Management Consulting",
-  "version": "2.4.1",
+  "version": "2.4.2",
   "description": "Structure ambiguous business problems, build financial cases and proposals, plan implementation, conduct due diligence, manage change, and produce executive-ready deliverables.",
   "icon": "./assets/management-consulting.png",
   "author": {
-    "name": "Rahil Banthia",
-    "url": "https://unsol.dev/"
+    "name": "Anot"
   },
   "repository": "https://github.com/anotb/management-consulting-plugin",
   "homepage": "https://github.com/anotb/management-consulting-plugin",
