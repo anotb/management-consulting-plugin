@@ -4,7 +4,7 @@ description: "Close or transition a consulting engagement through acceptance, ha
 license: MIT
 metadata:
   category: engagement-delivery
-  version: "2.4.1"
+  version: "2.4.2"
   author: Anot
 ---
 
