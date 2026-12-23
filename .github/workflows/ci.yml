@@ -1,7 +1,8 @@
 name: CI
 
 # Checks live in this file because Anthropic's directory only accepts Markdown,
-# text, JSON, YAML, and images in a plugin folder from unverified publishers.
+# text, JSON, and YAML here from unverified publishers. Images are left out too:
+# an update must keep every live image unchanged or remove them all.
 on:
   push:
     branches: [main]
@@ -24,7 +25,7 @@ jobs:
 
       - name: Plugin folder holds only file types the directory accepts
         run: |
-          bad=$(git ls-files | grep -Ev '\.(md|txt|json|ya?ml|png|jpe?g|gif|webp|ico)$' | grep -Ev '^(LICENSE|\.gitignore)$' || true)
+          bad=$(git ls-files | grep -Ev '\.(md|txt|json|ya?ml)$' | grep -Ev '^(LICENSE|\.gitignore)$' || true)
           shebang=$(git ls-files -z | xargs -0 grep -l '^#!' 2>/dev/null || true)
           agents=$(git ls-files | grep -Ei '(^|/)(claude(\.local)?|agents)\.md$|(^|/)\.claude/' || true)
           if [ -n "$bad$shebang$agents" ]; then

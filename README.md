@@ -131,11 +131,11 @@ Report problems and ask questions through [GitHub Issues](https://github.com/ano
 
 Start with the decision or artifact you need, include the evidence you have, and state the audience and constraints. The skills produce useful drafts with explicit gaps, distinguish observed results from forecasts, and connect recommendations to evidence and decision thresholds. They preserve client templates and agreed scope. Detailed methods load only when relevant. Output length follows the prompt, audience, and task; the skills impose no fixed word, paragraph, framework, or slide counts. Presentation guidance emphasizes compositions that fit the evidence, a coherent visual direction, and review of both individual slides and the whole deck.
 
-All 16 skill names and installation paths remain stable in 2.4.2. The core guidance uses standard Markdown and has no model, connector, or runtime dependency. File creation uses the host's available tools. The optional editable PowerPoint bridge helper uses a caller-supplied PptxGenJS installation; other presentation tools can implement the same exhibit checks.
+All 16 skill names and installation paths remain stable in 2.4.3. The core guidance uses standard Markdown and has no model, connector, or runtime dependency. File creation uses the host's available tools. The optional editable PowerPoint bridge helper uses a caller-supplied PptxGenJS installation; other presentation tools can implement the same exhibit checks.
 
 ## Build and verify
 
-Anthropic's directory accepts only Markdown, text, JSON, YAML, and images in the plugin folder from unverified publishers, and this repository is the plugin folder. Build and test logic therefore lives in GitHub Actions YAML:
+Anthropic's directory accepts only Markdown, text, JSON, YAML, and images in the plugin folder from unverified publishers, and this repository is the plugin folder. It also refuses an update that changes only some of the images, so the folder carries none and the build adds the icon to the OpenAI archive. Build and test logic therefore lives in GitHub Actions YAML:
 
 - `.github/actions/build/action.yml` builds the single-skill Claude Desktop bundle (`dist/management-consulting.skill`) and the OpenAI upload archive (`dist/management-consulting-openai.zip`).
 - `.github/workflows/ci.yml` runs on every pull request. It checks that only accepted file types are present, that every declared version matches, that the bundle and archive resources and links resolve, and that the waterfall helper published in the PowerPoint reference passes its tests. It also runs `claude plugin validate` and uploads both bundles as a workflow artifact.

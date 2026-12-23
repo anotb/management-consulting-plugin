@@ -4,7 +4,7 @@ description: "Design and facilitate consulting workshops, strategy offsites, dis
 license: MIT
 metadata:
   category: engagement-delivery
-  version: "2.4.2"
+  version: "2.4.3"
   author: Anot
 ---
 

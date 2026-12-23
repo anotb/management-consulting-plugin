@@ -3,7 +3,9 @@ description: >-
   Builds the single-skill Claude Desktop bundle (dist/management-consulting.skill)
   and the OpenAI upload archive (dist/management-consulting-openai.zip).
   The logic lives here because Anthropic's directory only accepts Markdown,
-  text, JSON, YAML, and images in a plugin folder from unverified publishers.
+  text, JSON, and YAML here from unverified publishers, and refuses an update
+  that changes some of its images. The icon therefore stays out of the plugin
+  folder and is added only to the OpenAI archive.
 
 runs:
   using: composite
@@ -90,8 +92,15 @@ runs:
         rm -rf "$BUILD" "$ZIP"
         mkdir -p "$STAGE/.claude-plugin" "$STAGE/.codex-plugin"
         cp "$ROOT/.claude-plugin/plugin.json" "$STAGE/.claude-plugin/"
-        cp "$ROOT/.codex-plugin/plugin.json" "$STAGE/.codex-plugin/"
-        cp -R "$ROOT/skills" "$ROOT/assets" "$STAGE/"
+        cp -R "$ROOT/skills" "$STAGE/"
+        # The OpenAI listing needs an icon. Take it from the last commit that held it.
+        ICON_COMMIT=7d7cddf074faa70a96644260600039c4162d941b
+        ICON=assets/management-consulting.png
+        mkdir -p "$STAGE/assets"
+        git -C "$ROOT" cat-file -e "$ICON_COMMIT" 2>/dev/null || git -C "$ROOT" fetch -q --depth=1 origin "$ICON_COMMIT"
+        git -C "$ROOT" show "$ICON_COMMIT:$ICON" > "$STAGE/$ICON"
+        jq --arg icon "./$ICON" '.interface += {composerIcon: $icon, logo: $icon}' \
+          "$ROOT/.codex-plugin/plugin.json" > "$STAGE/.codex-plugin/plugin.json"
         cp "$ROOT/LICENSE" "$ROOT/PRIVACY.md" "$ROOT/TERMS.md" "$ROOT/README.md" "$STAGE/"
         # zip -r keeps dot-directories, so both plugin manifests stay in the archive.
         ( cd "$BUILD" && zip -qr "$ZIP" management-consulting )

@@ -1,6 +1,6 @@
 {
   "name": "management-consulting",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "description": "Structure business problems, build recommendations, and support consulting work from proposal through closeout.",
   "author": {
     "name": "Rahil Banthia",
@@ -39,8 +39,6 @@
       "Turn this recommendation into an implementation plan with owners, milestones, and risks.",
       "Build an executive-ready storyline from these findings and recommendations."
     ],
-    "brandColor": "#0E7490",
-    "composerIcon": "./assets/management-consulting.png",
-    "logo": "./assets/management-consulting.png"
+    "brandColor": "#0E7490"
   }
 }

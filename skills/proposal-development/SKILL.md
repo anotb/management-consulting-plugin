@@ -4,7 +4,7 @@ description: "Develop consulting pursuits, RFP responses, proposals, statements 
 license: MIT
 metadata:
   category: business-development
-  version: "2.4.2"
+  version: "2.4.3"
   author: Anot
 ---
 

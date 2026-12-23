@@ -4,7 +4,7 @@ description: "Create and refine consulting reports, decision memos, and executiv
 license: MIT
 metadata:
   category: communication
-  version: "2.4.2"
+  version: "2.4.3"
   author: Anot
 ---
 
