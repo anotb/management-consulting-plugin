@@ -4,7 +4,7 @@ description: "Structure an ambiguous business decision, test competing explanati
 license: MIT
 metadata:
   category: problem-solving
-  version: "2.4.2"
+  version: "2.4.3"
   author: Anot
 ---
 

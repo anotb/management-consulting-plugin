@@ -4,7 +4,7 @@ description: "Price consulting engagements and evaluate delivery economics. Use 
 license: MIT
 metadata:
   category: business-development
-  version: "2.4.2"
+  version: "2.4.3"
   author: Anot
 ---
 
