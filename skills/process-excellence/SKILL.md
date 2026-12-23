@@ -34,7 +34,7 @@ Compare feasible changes by impact, cost, service risk, adoption, and reversibil
 
 Build the financial effect from volumes, time, rates, quality, and actual cost changes. Separate released labor capacity from reduced spending. Increased throughput produces revenue only if demand and downstream capacity permit it; use incremental contribution and cash where appropriate. Keep service quality, risk, and nonfinancial outcomes visible when they are the reason for the change.
 
-State the period and included costs for ROI and payback. Calculate net ROI as `(benefits-costs)/costs` over that period; show implementation, ongoing costs, and the benefit ramp. Do not count the same improvement as labor savings and redeployed capacity simultaneously.
+State the period and included costs for ROI and payback. Calculate net ROI as (benefits-costs)/costs over that period; show implementation, ongoing costs, and the benefit ramp. Do not count the same improvement as labor savings and redeployed capacity simultaneously.
 
 ## Sustain and deliver
 

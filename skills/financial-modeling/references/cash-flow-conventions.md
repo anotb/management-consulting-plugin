@@ -12,9 +12,9 @@ Match nominal flows to a nominal rate and real flows to a real rate in the same 
 
 | Metric | Calculation | Qualification |
 |---|---|---|
-| NPV | `sum(CF_t / (1+r)^t)` including time zero | Use a rate matching the flows and period. Many spreadsheet NPV functions assume the first argument flow is at period 1, so add time-zero cash separately. For actual dates use an appropriate dated calculation. |
+| NPV | sum(CF_t / (1+r)^t) including time zero | Use a rate matching the flows and period. Many spreadsheet NPV functions assume the first argument flow is at period 1, so add time-zero cash separately. For actual dates use an appropriate dated calculation. |
 | IRR | Rate solving NPV = 0 | Nonconventional cash flows can have multiple or no solutions. Inspect sign changes and check the root. Compare mutually exclusive investments using incremental NPV and constraints, not the largest IRR alone. |
-| Net ROI | `(benefits - costs) / costs` over the specified period | Define included costs and whether values are discounted. Do not confuse it with `benefits / costs`, the benefit-cost multiple. A zero denominator makes the ratio undefined. |
+| Net ROI | (benefits - costs) / costs over the specified period | Define included costs and whether values are discounted. Do not confuse it with benefits / costs, the benefit-cost multiple. A zero denominator makes the ratio undefined. |
 | Simple payback | First time cumulative undiscounted cash flow recovers the outlay | State if not recovered within the horizon. Interpolate within a period only if the assumed receipt pattern supports it; a year-end receipt does not arrive monthly. |
 | Discounted payback | First time cumulative discounted flow becomes nonnegative | It may differ materially from simple payback. Neither captures value after recovery. |
 | Break-even volume | Fixed cost / unit contribution margin | Use consistent periods and a positive contribution margin. Check capacity, product mix, and whether price or variable costs change with volume. |

@@ -33,7 +33,7 @@ Follow an explicit format request. If the format is open, a memo or report suits
 - When designing or substantially revising slides, read [slide design](references/slide-design.md) for visual direction, composition, analytical emphasis, and review across the deck.
 - When producing a PowerPoint file with code, read [PPTX generation](references/pptx-generation.md). The optional bridge helper is a tool-specific implementation, not a requirement for other presentation tools.
 
-Use the host's available document, spreadsheet, or presentation tools and relevant format skills if available. This skill supplies consulting content and review criteria; it does not depend on a particular agent or installed plugin. For a requested file, create the file when tools permit. If creation or rendering is unavailable, state the limitation and deliver the usable portion without claiming a finished artifact.
+Use the host's available document, spreadsheet, or presentation tools and relevant format skills if available. This skill supplies consulting content and review criteria; it does not depend on a particular product. For a requested file, create the file when tools permit. If creation or rendering is unavailable, state the limitation and deliver the usable portion without claiming a finished artifact.
 
 ## Check before delivery
 

@@ -28,7 +28,7 @@ Calculate the relevant measures with available tools and state their definitions
 
 - Delivery margin amount = fee minus defined direct delivery cost; percentage = that amount divided by fee.
 - Profit after allocations = fee minus all included costs, counted once; percentage = profit divided by fee.
-- Minimum fee for target margin `m` on that cost basis = included cost / `(1-m)`, for `m < 1`.
+- Minimum fee for target margin m on that cost basis = included cost / (1-m), for m < 1.
 - Realization = actual fee / rate-card value of actual delivery effort. Explain write-offs, discounts, and scope growth.
 - Effective daily rate = fee / total person-days. Confirm the workday length and distinguish headcount from effort.
 
@@ -40,7 +40,7 @@ Use [commercial structures and negotiation](references/commercial-structures.md)
 
 Tie payment timing to the delivery cost curve, exposure to delayed acceptance, and procurement constraints. Quantify financing costs where material instead of imposing a universal Net 30 or final-payment cap. Make scope, client dependencies, change control, acceptance, and exit terms specific to the engagement.
 
-For the client's value case, distinguish benefit-cost multiple (`benefits / costs`) from net ROI (`(benefits-costs)/costs`). Include relevant client implementation and operating costs, not only the consulting fee. Explain whether benefits are cash savings, released capacity, incremental contribution, or risk reduction. Claim attribution only where supported.
+For the client's value case, distinguish benefit-cost multiple (benefits / costs) from net ROI ((benefits-costs)/costs). Include relevant client implementation and operating costs, not only the consulting fee. Explain whether benefits are cash savings, released capacity, incremental contribution, or risk reduction. Claim attribution only where supported.
 
 ## Deliver
 

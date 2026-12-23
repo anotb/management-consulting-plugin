@@ -18,9 +18,9 @@ Report major path variants, case duration, waiting, rework, and deviations from 
 
 Before interpreting conventional Cp/Cpk, establish appropriate specification limits, process stability, measurement quality, sufficient representative data, and a suitable distributional method. Conventional normal-distribution formulas do not make arbitrary data normal. A one-sided service deadline does not justify inventing a lower specification limit.
 
-For suitable two-sided limits, `Cp = (USL-LSL)/(6σ)` and `Cpk = min((USL-μ)/(3σ), (μ-LSL)/(3σ))`. Define how within-process variation is estimated. Report uncertainty and use an appropriate nonnormal or attribute method where warranted. If the data cannot support capability inference, report observed performance and a measurement plan instead.
+For suitable two-sided limits, Cp = (USL-LSL)/(6σ) and Cpk = min((USL-μ)/(3σ), (μ-LSL)/(3σ)). Define how within-process variation is estimated. Report uncertainty and use an appropriate nonnormal or attribute method where warranted. If the data cannot support capability inference, report observed performance and a measurement plan instead.
 
-Primary reference: [NIST process capability](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm), checked September 5, 2026. Consult the applicable method before making a statistical claim.
+Primary reference: NIST process capability, checked September 5, 2026. Consult the applicable method before making a statistical claim.
 
 ## Control charts
 

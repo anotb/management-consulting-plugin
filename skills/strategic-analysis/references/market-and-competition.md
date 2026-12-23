@@ -6,7 +6,7 @@ Define the customer, need, geography, product, period, and value-chain boundary 
 
 Build bottom-up where inputs allow: eligible customers × purchase frequency × realized spend, or units × realized price. Check overlaps, channel margins, utilization, currency, inflation, and whether spend includes products outside scope. Reconcile with a top-down source using comparable definitions; do not average incompatible estimates.
 
-Separate historical growth from forecast growth. CAGR is `(ending / starting)^(1 / years) - 1` for positive comparable endpoints; explain step changes, acquisitions, and an unusual base period. A forecast should identify its volume, price, mix, penetration, or capacity drivers. Show a range tied to uncertain inputs and the obtainable share needed to make entry worthwhile.
+Separate historical growth from forecast growth. CAGR is (ending / starting)^(1 / years) - 1 for positive comparable endpoints; explain step changes, acquisitions, and an unusual base period. A forecast should identify its volume, price, mix, penetration, or capacity drivers. Show a range tied to uncertain inputs and the obtainable share needed to make entry worthwhile.
 
 ## Assess competitors from the buyer's perspective
 
