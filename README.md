@@ -144,7 +144,9 @@ Both builds exclude local review notes. Desktop bundles preserve nested resource
 
 ## Release
 
-Raise `version` in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.codex-plugin/plugin.json`, and each skill, then merge to `main`. CI fails if these differ. GitHub Actions then tags the version and publishes a release with the Desktop bundle and the OpenAI archive, and the Claude directory scans the commit. Each new version waits for an Anthropic reviewer after **Publish update** is selected in the [developer portal](https://claude.ai/directory/manage). Confirm that the button targets the newest version, because it can also list older commits.
+Raise `version` in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.codex-plugin/plugin.json`, and each skill, then merge to `main`. CI fails if these differ. GitHub Actions then tags the version and publishes a release with the Desktop bundle and the OpenAI archive.
+
+The Claude directory does not read `main`. It tracks the `directory` branch, which holds only `.claude-plugin/plugin.json`, `LICENSE`, `README.md`, and `skills/`. That copy omits code blocks, commands, and web addresses, because the directory refuses text updates that contain them from unverified publishers. To update the listing, carry the release over to `directory` by hand and push it, then check the result in the [developer portal](https://claude.ai/directory/manage). Merging `directory` into `main`, or `main` into `directory`, would undo the difference.
 
 ## Heads up
 
